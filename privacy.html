@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Kebijakan Privasi — Teman Tazyin</title>
+<style>
+  :root { --green:#047857; --ink:#1f2937; --muted:#6b7280; --cream:#fefbf5; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--cream); color:var(--ink);
+    font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height:1.65; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { color:var(--green); font-size: 1.7rem; margin: 0 0 4px; }
+  h2 { color:var(--green); font-size: 1.15rem; margin: 32px 0 8px; }
+  .updated { color:var(--muted); font-size:.9rem; margin-bottom: 24px; }
+  ul { padding-left: 1.2em; }
+  li { margin: 6px 0; }
+  a { color:var(--green); }
+  hr { border:none; border-top:1px solid #e5e7eb; margin:32px 0; }
+  .foot { color:var(--muted); font-style:italic; font-size:.95rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Kebijakan Privasi — Teman Tazyin</h1>
+  <p class="updated">Terakhir diperbarui: 24 Juni 2026</p>
+
+  <p>Teman Tazyin ("aplikasi", "kami") adalah aplikasi untuk <strong>menyalin (menulis) Al-Qur'an</strong> dari Mushaf Tazyin. Kami menghormati privasimu. Dokumen ini menjelaskan data apa yang kami kumpulkan, untuk apa, dan hak-hakmu.</p>
+
+  <h2>1. Data yang kami kumpulkan</h2>
+  <p>Saat kamu memakai aplikasi, kami menyimpan:</p>
+  <ul>
+    <li><strong>Identitas akun</strong> — saat masuk dengan Google: alamat email dan nama yang diberikan Google. Saat masuk dengan email/kata sandi: alamat email. (Kata sandi tidak pernah kami simpan dalam bentuk teks — dikelola oleh penyedia autentikasi.)</li>
+    <li><strong>Profil</strong> — nama tampilan, nomor WhatsApp (opsional, jika kamu isi), jilid yang kamu miliki, pilihan qari, target ayat harian, dan preferensi (transliterasi, jam pengingat).</li>
+    <li><strong>Aktivitas menulis</strong> — ayat yang kamu tandai sudah ditulis, tanggalnya, sesi menulis, streak, dan pencapaian (badge). Ini dipakai untuk menghitung progres dan estimasi khatam.</li>
+    <li><strong>Circle (opsional)</strong> — hanya jika kamu <strong>memilih bergabung</strong>: nama alias (default anonim/tersamar), jumlah ayat pekan ini, dan "beri semangat" antar peserta.</li>
+  </ul>
+  <p>Kami <strong>tidak</strong> mengumpulkan lokasi, kontak, kamera, mikrofon, atau rekaman audio. Aplikasi hanya <strong>memutar</strong> audio murottal sebagai bantuan dengar.</p>
+
+  <h2>2. Untuk apa data dipakai</h2>
+  <ul>
+    <li>Menyediakan fungsi inti: menyimpan progres menulismu dan menampilkannya di perangkat.</li>
+    <li>Mengirim <strong>pengingat harian lokal</strong> (jika kamu aktifkan) di jam yang kamu pilih. Notifikasi dijadwalkan di perangkatmu — tidak ada server yang mengirim pesan.</li>
+    <li>Menampilkan papan <strong>Circle</strong> (jika kamu ikut) agar bisa saling menyemangati dalam kebaikan.</li>
+  </ul>
+  <p>Kami <strong>tidak</strong> menjual datamu, <strong>tidak</strong> memakai untuk iklan, dan <strong>tidak</strong> memuat SDK pelacak/iklan pihak ketiga.</p>
+
+  <h2>3. Berbagi data</h2>
+  <ul>
+    <li><strong>Circle</strong> bersifat <strong>opt-in</strong>. Jika kamu bergabung, hanya <strong>nama alias (tersamar)</strong> dan <strong>jumlah ayat pekan ini</strong> + jumlah semangat yang terlihat oleh peserta lain. Identitas asli (email, ID akun, nomor) <strong>tidak pernah</strong> ditampilkan. Kamu bisa keluar kapan saja, dan default-nya anonim.</li>
+    <li>Kami tidak membagikan data ke pihak lain selain penyedia layanan teknis di bawah.</li>
+  </ul>
+
+  <h2>4. Penyedia layanan pihak ketiga</h2>
+  <ul>
+    <li><strong>Supabase</strong> — penyimpanan database & autentikasi. Akses data dibatasi per-pengguna dengan Row-Level Security.</li>
+    <li><strong>Google Sign-In</strong> — jika kamu memilih masuk dengan Google.</li>
+    <li><strong>CDN audio</strong> (cdn.islamic.network / everyayah.com) — saat memutar murottal, perangkatmu mengambil berkas audio. Tidak ada data pribadi yang dikirim ke CDN selain permintaan berkas audio biasa.</li>
+  </ul>
+  <p>Semua komunikasi memakai HTTPS (terenkripsi saat transit).</p>
+
+  <h2>5. Penyimpanan & penghapusan</h2>
+  <ul>
+    <li>Data disimpan selama akunmu aktif.</li>
+    <li><strong>Hapus akun:</strong> di dalam aplikasi, buka <strong>Profil → Hapus akun</strong>. Ini menghapus <strong>permanen</strong> seluruh datamu (profil, progres, streak, badge, sesi, Circle) dan identitas akunmu. Tindakan ini tidak bisa dibatalkan.</li>
+    <li>Kamu juga bisa meminta penghapusan dengan menghubungi kami (lihat Kontak).</li>
+  </ul>
+
+  <h2>6. Anak-anak</h2>
+  <p>Aplikasi ditujukan untuk umum dan tidak secara khusus menyasar anak di bawah 13 tahun. Kami tidak sengaja mengumpulkan data anak.</p>
+
+  <h2>7. Keamanan</h2>
+  <p>Akses data dilindungi autentikasi dan Row-Level Security (setiap pengguna hanya bisa mengakses datanya sendiri). Sesi disimpan terenkripsi di perangkat.</p>
+
+  <h2>8. Perubahan kebijakan</h2>
+  <p>Jika ada perubahan, tanggal "Terakhir diperbarui" di atas akan diperbarui.</p>
+
+  <h2>9. Kontak</h2>
+  <p>Pertanyaan atau permintaan terkait data: <strong>WhatsApp +62 813-8570-8799</strong> atau email pengelola aplikasi.</p>
+
+  <hr />
+  <p class="foot">Teman Tazyin — semoga memudahkan dalam menyalin dan mendekat kepada Al-Qur'an.</p>
+</div>
+</body>
+</html>
